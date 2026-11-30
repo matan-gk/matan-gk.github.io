@@ -947,3 +947,6 @@ The first-run welcome had "שמירה" followed by three similar buttons (save c
 - Google buttons (welcome and the Backup tab) show the Google "G" on a white button.
 - Later profiles (not the first run) keep "שמירה" and have no restore options, as before.
 - Test: `welcomestarttest`.
+
+## Step 77: Cloud Castle plan and art prompts (branch `docs-cloud-castle-plan`, off main; version 2026.11.30a)
+Planning only, no game change. `docs/CLOUD_CASTLE_PLAN.md`: after more than 150 tokens earned the player can buy the railing at the room's edge, which puts the room in the sky and opens a zoomed-out castle view; more rooms (play room first, then bakery, garden, treehouse, observatory) are bought at rising prices and each is a whole room with its own items and centrepieces. The first room's data stays where it is; the castle lives in a new `space.castle` (cloud document version 8). The castle view shows each room as built, from cached snapshots, so no "full room" art is needed. A save file (the same `CQ1` text) is planned first so a large save needs no pasting. Art prompts for the sky, railing, platforms, slot glow and the play room: `docs/personal-space/GEMINI_PROMPTS_CLOUD_CASTLE.md`.
